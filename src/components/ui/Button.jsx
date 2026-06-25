@@ -1,5 +1,5 @@
 import React from 'react';
-import { spacing, borderRadius, transitions } from '../../styles/spacing';
+import { borderRadius, transitions } from '../../styles/spacing';
 
 const Button = ({
   children,

@@ -1,14 +1,10 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { useTheme } from '../hooks/useTheme';
-import { useResponsive } from '../hooks/useResponsive';
-import { spacing, borderRadius, shadows } from '../styles/spacing';
+import { spacing } from '../styles/spacing';
 import Icon from './ui/Icon';
-import Button from './ui/Button';
-import Card from './ui/Card';
 
 const Navigation = ({ activeTab, setActiveTab }) => {
-  const { isDark, colors } = useTheme();
-  const { isMobile } = useResponsive();
+  const { colors } = useTheme();
 
   const tabs = [
     { id: 'dashboard', label: 'Dashboard', icon: 'chart' },

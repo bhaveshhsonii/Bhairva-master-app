@@ -1,17 +1,15 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { useTheme } from '../hooks/useTheme';
 import { useResponsive } from '../hooks/useResponsive';
-import { spacing, borderRadius, shadows } from '../styles/spacing';
-import Icon from './ui/Icon';
-import Button from './ui/Button';
+import { spacing, borderRadius } from '../styles/spacing';
 import Card from './ui/Card';
 
 const Dashboard = () => {
   const { isDark, colors } = useTheme();
-  const { isMobile, isTablet } = useResponsive();
-  const [dayNum, setDayNum] = useState(45);
-  const [cycleDay, setCycleDay] = useState(3);
-  const [completedToday, setCompletedToday] = useState(8);
+  const { isMobile } = useResponsive();
+  const [dayNum] = useState(45);
+  const [cycleDay] = useState(3);
+  const [completedToday] = useState(8);
   const [totalToday] = useState(14);
 
   const progressPercent = Math.round((completedToday / totalToday) * 100);
