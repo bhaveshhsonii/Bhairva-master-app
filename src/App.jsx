@@ -1,15 +1,11 @@
 import React, { useState } from 'react';
-import { useTheme } from '../hooks/useTheme';
-import { useResponsive } from '../hooks/useResponsive';
-import { spacing } from '../styles/spacing';
-import Icon from './ui/Icon';
-import Button from './ui/Button';
-import Dashboard from './Dashboard';
-import Navigation from './Navigation';
+import { useTheme } from './hooks/useTheme';
+import { spacing } from './styles/spacing';
+import Dashboard from './components/Dashboard';
+import Navigation from './components/Navigation';
 
 const App = () => {
   const { isDark, toggleTheme, colors } = useTheme();
-  const { isMobile, isTablet, isDesktop } = useResponsive();
   const [activeTab, setActiveTab] = useState('dashboard');
 
   return (
